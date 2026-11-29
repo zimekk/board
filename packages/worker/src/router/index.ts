@@ -114,12 +114,15 @@ export const router = () => {
     )
     .post("/delayed", json(), async (req, res) =>
       z
-        .object({})
+        .object({
+          start: z.number().default(0),
+          limit: z.number().default(250),
+        })
         .parseAsync(req.body)
-        .then(async () => {
-          const list = (await worker.queue.getDelayed()).map((job) =>
-            job.toJSON(),
-          );
+        .then(async ({ start, limit }) => {
+          const list = (
+            await worker.queue.getDelayed(start, start + limit - 1)
+          ).map((job) => job.toJSON());
           return z.looseObject({}).array().parseAsync(list);
         })
         .then((entries) => res.json(entries)),
@@ -144,12 +147,15 @@ export const router = () => {
     )
     .post("/failed", json(), async (req, res) =>
       z
-        .object({})
+        .object({
+          start: z.number().default(0),
+          limit: z.number().default(250),
+        })
         .parseAsync(req.body)
-        .then(async () => {
-          const list = (await worker.queue.getFailed()).map((job) =>
-            job.toJSON(),
-          );
+        .then(async ({ start, limit }) => {
+          const list = (
+            await worker.queue.getFailed(start, start + limit - 1)
+          ).map((job) => job.toJSON());
           return z.looseObject({}).array().parseAsync(list.filter(Boolean));
         })
         .then((entries) => res.json(entries)),
