@@ -146,15 +146,15 @@ export const records = [
       repeat: { cron: "15 8 * * *" },
     },
   },
-  {
-    blocked: true,
-    data: {
-      url: "https://www.x-kom.pl/promocje",
-    },
-    opts: {
-      repeat: { cron: "1 11,20 * * *" },
-    },
-  },
+  // {
+  //   blocked: true,
+  //   data: {
+  //     url: "https://www.x-kom.pl/promocje",
+  //   },
+  //   opts: {
+  //     repeat: { cron: "1 11,20 * * *" },
+  //   },
+  // },
   {
     blocked: true,
     data: {
@@ -470,6 +470,7 @@ export const records = [
       // "g-2/c/1329-notebooki-laptopy-13-3.html?producent=357-apple",
       // "g-2/c/1331-notebooki-laptopy-15-3.html?producent=357-apple",
       "g-2/c/1439-plecaki-na-laptopy.html?producent=1150-thule",
+      "g-2/c/1522-laptopy-15-16.html?producent=396-dell&f100100-karta-graficzna=1046724-zintegrowane-intel&f100109-pamiec-ram=1063816-16-gb",
       "g-2/c/1663-tablety.html?producent=357-apple",
       "g-2/c/1709-nettopy-mini-pc.html?producent=357-apple",
       "g-2/c/1709-nettopy-mini-pc.html?producent=1832-raspberry-pi",
@@ -511,6 +512,9 @@ export const records = [
       "g-5/c/3402-pamieci-ram-ddr5.html?producent=2484-kingston-fury",
       "g-5/c/3618-plyty-glowne-socket-am5.html",
       "g-6/c/15-monitory.html?producent=357-apple",
+      "g-6/c/32-klawiatury.html?producent=42-logitech",
+      "g-6/c/32-klawiatury.html?producent=2672-keychron",
+      "g-6/c/32-klawiatury.html?producent=3194-canyon",
       // "g-6/c/34-zasilacze-awaryjne-ups.html?producent=154-apc",
       // "g-6/c/34-zasilacze-awaryjne-ups.html?producent=1308-eaton",
       "g-6/c/34-zasilacze-awaryjne-ups.html?f%5Bprice%5D%5Bto%5D=10000&producent=154-apc&producent=1053-cyberpower&producent=1308-eaton&f3019-typ-obudowy=51340-rack&f7870-typ-produktu=180922-zasilacz-ups&hide_unavailable=1",
@@ -663,6 +667,8 @@ export const records = [
       "category=ladowarki-ipod-iphone&__=Apple",
       // "category=laptopy-i-netbooki&__=Apple",
       "category=laptopy-i-netbooki&__=Apple&_n=14&_hz=34%2C22%2C21%2C23%2C20%2C19",
+      // https://www.euro.com.pl/laptopy-i-netbooki,_Dell,przekatna-ekranu_1!15-_1:16-_1,pamiec-ram_2!16-gb,n14.bhtml
+      "category=laptopy-i-netbooki&__=Dell&_hz=34%2C35&_l=2&_n=14",
       "category=lodowki-do-zabudowy&__=Siemens",
       "category=lokowko-suszarki&__=Babyliss,Dyson,Remington",
       // "category=miksery-kielichowe&__=Bosch,KitchenAid,Tefal,wmf",
